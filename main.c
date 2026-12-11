@@ -1,7 +1,8 @@
 #include <stdio.h>
 
-int main(void)
+int main()
 {
+/* Select the target operating system at compile time. */
 #if defined(_WIN32)
     puts("Windows");
 #elif defined(__linux__)
