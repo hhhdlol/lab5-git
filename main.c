@@ -8,7 +8,7 @@ int main()
 #elif defined(__linux__)
     puts("Linux");
 #else
-    puts("Unsupported operating system");
+    fputs("Unsupported operating system\n", stderr);
     return 1;
 #endif
 
