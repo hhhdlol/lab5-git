@@ -2,9 +2,7 @@
 
 int main(void)
 {
-#if defined(_WIN32)
-    puts("Windows");
-#elif defined(__linux__)
+#if defined(__linux__)
     puts("Linux");
 #else
     puts("Unsupported operating system");
